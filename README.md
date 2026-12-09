@@ -94,15 +94,3 @@ Information Systems Engineering student (8th semester) at **UPC**, in the top 20
 **Software Development Intern at SUPERINKA** — automating accounting workflows and SUNAT electronic invoicing with Python, FastAPI and Next.js.
 
 <img src="assets/divider.svg" width="100%" height="4" alt="" />
-
-## Activity
-
-<div align="center">
-
-<img src="https://ghchart.rshah.org/f59e0b/Jeancmd989" alt="GitHub contributions" width="90%" />
-
-<br/><br/>
-
-![Followers](https://img.shields.io/github/followers/Jeancmd989?style=flat-square&label=Followers&labelColor=0F172A&color=1D4ED8)
-
-</div>
